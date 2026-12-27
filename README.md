@@ -479,14 +479,14 @@ it cannot be saved in a workflow, execution history, or image metadata:
 **Windows batch file:**
 
 ```bat
-set "CYBERDELIA_Z_ENGINEER_ALLOWED_API_URLS=http://192.168.178.92:8000/v1"
+set "CYBERDELIA_Z_ENGINEER_ALLOWED_API_URLS=http://192.168.1.50:8000/v1"
 set "CYBERDELIA_Z_ENGINEER_API_KEY=your-api-key"
 ```
 
 **macOS or Linux:**
 
 ```bash
-export CYBERDELIA_Z_ENGINEER_ALLOWED_API_URLS="http://192.168.178.92:8000/v1"
+export CYBERDELIA_Z_ENGINEER_ALLOWED_API_URLS="http://192.168.1.50:8000/v1"
 export CYBERDELIA_Z_ENGINEER_API_KEY="your-api-key"
 ```
 
